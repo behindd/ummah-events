@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/ummah-events/static/css/main.e6c13ad2.css",
-    "main.js": "/ummah-events/static/js/main.01c09644.js",
+    "main.js": "/ummah-events/static/js/main.ee570e12.js",
     "static/js/453.c304d099.chunk.js": "/ummah-events/static/js/453.c304d099.chunk.js",
     "index.html": "/ummah-events/index.html",
     "main.e6c13ad2.css.map": "/ummah-events/static/css/main.e6c13ad2.css.map",
-    "main.01c09644.js.map": "/ummah-events/static/js/main.01c09644.js.map",
+    "main.ee570e12.js.map": "/ummah-events/static/js/main.ee570e12.js.map",
     "453.c304d099.chunk.js.map": "/ummah-events/static/js/453.c304d099.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.01c09644.js"
+    "static/js/main.ee570e12.js"
   ]
 }
